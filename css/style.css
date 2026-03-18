@@ -1,0 +1,107 @@
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.nav__item {
+    display: inline-block;
+    text-align: center;
+    width: 100px;
+    font-family: Arial;
+    margin-top: 15px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav {
+    width: 1105px;
+    height: 50px;
+    background-color: brown;
+    text-align: center;
+}
+
+.introduction__box {
+    width: 300px;
+    display: inline-block;
+    text-align: center;
+    font-family: Arial;
+    margin-left: 100px;
+}
+
+.introduction__img {
+    width: 500px;
+    height: 300px;
+    display: inline-block;
+    margin-left: 200px;
+    margin-top: 10px;
+}
+
+.introduction__title {
+    font-weight: bold;
+}
+
+.introduction__lead {
+    color: brown;
+    font-weight: bold;
+}
+
+.introduction__btn {
+    background-color: brown;
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    font-size: 17px;
+}
+
+.about {
+    font-family: Arial;
+    font-weight: bold;
+}
+
+.about__title {
+   text-align: center;
+} 
+
+.about__text {
+    display: inline-block;
+    width: 400px;
+    margin-left: 50px;
+}
+
+.about__img {
+    width: 500px;
+    height: 300px;
+    display: inline-block;
+    margin-left: 150px;
+}
+
+.gallary__img {
+    width: 350px;
+    height: 250px;
+    margin-left: 10px;
+}
+
+.gallery__title {
+    font-family: Arial;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer {
+    width: 1105px;
+    height: 50px;
+    background-color: brown;
+}
+
+.footer__copy {
+    padding-top: 15px;
+    text-align: center;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+}
